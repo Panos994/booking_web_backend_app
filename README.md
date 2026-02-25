@@ -2,6 +2,7 @@
 
 A simple **Booking system backend** built with **Spring Boot**, focused on managing bookings between **customers** and **providers** that offer different **services**.
 
+
 ## Tech Stack
 - Java + Spring Boot
 - Spring Web (REST APIs)
